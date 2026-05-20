@@ -4,4 +4,4 @@ use Illuminate\Support\Facades\Schedule;
 
 Schedule::command(
     'websites:monitor'
-)->everyMinute();
+)->everyFifteenMinutes();
